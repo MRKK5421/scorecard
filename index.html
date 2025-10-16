@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCORE CARD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>SCORE CARD</h1>
+
+  <div class="container">
+    <div id="matchResult" class="match-result"></div>
+
+    <div class="setup">
+      <label for="oversInput">Enter Total Overs:</label>
+      <input type="number" id="oversInput" min="1" max="20" placeholder="e.g., 10">
+      <button id="startMatchBtn">Start Match</button>
+    </div>
+
+    <div class="innings-selector">
+      <button id="innings1Btn" class="active">Innings 1</button>
+      <button id="innings2Btn">Innings 2</button>
+    </div>
+
+    <div class="scoreboard">
+      <h2 id="inningsTitle">Innings 1</h2>
+      <h3 id="targetDisplay"></h3>
+      <h3 id="scoreDisplay">Score: 0 / 0</h3>
+      <p id="overDisplay">Overs: 0.0</p>
+    </div>
+
+    <div class="buttons">
+      <button data-run="1">1 Run</button>
+      <button data-run="2">2 Runs</button>
+      <button data-run="3">3 Runs</button>
+      <button data-run="4">4 Runs</button>
+      <button data-run="5">5 Runs</button>
+      <button data-run="6">6 Runs</button>
+      <button data-type="dot">Dot</button>
+      <button data-type="wide">Wide</button>
+      <button data-type="noball">No Ball</button>
+      <button data-type="out">Out</button>
+    </div>
+
+    <div class="over-details">
+      <h4>Over Details</h4>
+      <ul id="overList"></ul>
+    </div>
+
+    <div class="restart-section">
+      <button id="restartBtn">Restart Match</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

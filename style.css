@@ -1,0 +1,209 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: radial-gradient(circle at top left, #0a0a0a, #1b1b1b, #000);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #00ffe0;
+  text-shadow: 0 0 10px #00ffe0;
+  letter-spacing: 1px;
+}
+
+.result-banner {
+  background: rgba(0, 255, 255, 0.1);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  color: #00ffe0;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.15);
+  width: 90%;
+  max-width: 500px;
+  backdrop-filter: blur(8px);
+  transition: 0.3s ease;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 25px;
+  width: 95%;
+  max-width: 500px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.container:hover {
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.2);
+}
+
+.setup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+label {
+  color: #ccc;
+}
+
+input, button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+input {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+button {
+  cursor: pointer;
+  background: linear-gradient(90deg, #00ffe0, #0078ff);
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #00ccff, #0066ff);
+}
+
+.innings-selector {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 15px;
+}
+
+.innings-selector button {
+  flex: 1;
+  margin: 0 5px;
+  background: rgba(0, 255, 255, 0.2);
+  color: #00ffe0;
+  font-weight: 600;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+}
+
+.innings-selector button.active {
+  background: linear-gradient(90deg, #00ffe0, #0078ff);
+  color: #000;
+}
+
+.scoreboard {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#scoreDisplay {
+  font-size: 1.4rem;
+  color: #00ffe0;
+  text-shadow: 0 0 10px #00ffe0;
+}
+
+#overDisplay {
+  color: #aaa;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.buttons button {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-weight: 600;
+}
+
+.buttons button:hover {
+  background: linear-gradient(90deg, #00ffe0, #0078ff);
+  color: #000;
+}
+
+.over-details {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.over-details h4 {
+  margin-top: 0;
+  color: #00ffe0;
+  text-shadow: 0 0 8px #00ffe0;
+}
+
+#overList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#overList li {
+  background: rgba(255, 255, 255, 0.05);
+  margin-bottom: 6px;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.95rem;
+}
+
+.restart-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#restartBtn {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  color: #fff;
+  font-weight: 700;
+}
+
+#restartBtn:hover {
+  background: linear-gradient(90deg, #ff1e56, #ff2a68);
+  transform: scale(1.05);
+}
+/* same styles as before above... */
+
+.match-result {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #00ffe0;
+  text-shadow: 0 0 10px #00ffe0;
+  margin-bottom: 15px;
+  display: none;
+}
+
+/* target display highlight */
+#targetDisplay {
+  color: #ffcc00;
+  text-shadow: 0 0 8px #ffcc00;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
